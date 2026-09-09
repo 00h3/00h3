@@ -4,7 +4,7 @@
 
 ### Software Engineer @ QBLOCK
 
-I build apps, systems, LLMs, AI APIs, and other things I think are interesting.
+I build apps, systems, LLMs, AI APIs, and other things I think are interesting.. and i make them look GOOOOD.
 
 <br>
 
@@ -25,7 +25,7 @@ I'm a software engineer at **QBLOCK**.
 
 I build things across **Android, iOS, web, backend systems, LLMs, AI applications, APIs, and reverse engineering**.
 
-I like making products from the ground up — figuring out how something should work, building the actual software, connecting the systems together, and making the final thing feel good to use.
+I like making products from the ground up  figuring out how something should work, building the actual software, connecting the systems together, and making the final thing feel good to use.
 
 A lot of my work is experimental too.
 
@@ -35,7 +35,7 @@ Sometimes I have an idea and just want to see if I can actually build it.
 
 # what i do
 
-### 📱 Mobile
+###  Mobile
 
 I build mobile applications for both **Android and iOS**.
 
@@ -63,7 +63,7 @@ I like working close to the platform and understanding how the application actua
 
 ---
 
-### 🌐 Web
+### Web
 
 I build modern web applications and platforms.
 
@@ -78,7 +78,7 @@ I build modern web applications and platforms.
 
 ---
 
-### 🧠 LLMs & AI
+### LLMs & AI
 
 I build **LLMs, AI applications, and AI APIs**.
 
@@ -98,25 +98,13 @@ Things I work on include:
 
 ---
 
-### 🔬 Reverse Engineering
+###  Reverse Engineering
 
 I also work with **reverse engineering and software analysis**.
 
 I'm interested in understanding how software works when you don't have the original implementation in front of you.
 
-That can include:
 
-- application analysis
-- binary analysis
-- protocol analysis
-- debugging
-- runtime behavior
-- software internals
-- API behavior
-- understanding compiled applications
-- security research
-
-The interesting part for me is taking something that looks like a black box and figuring out what is actually happening inside it.
 
 ---
 
