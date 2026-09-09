@@ -2,171 +2,189 @@
 
 # h3
 
-### Software Engineer · QBLOCK
+### Software Engineer @ QBLOCK
 
-Building mobile applications, web platforms, LLMs, AI applications, and APIs.
+I build apps, systems, LLMs, AI APIs, and other things I think are interesting.
 
-<br />
+<br>
 
-[![QBLOCK](https://img.shields.io/badge/QBLOCK-FA4616?style=for-the-badge&logoColor=white)](#)
-[![Android](https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=3DDC84)](#)
-[![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6)](#)
-[![Kotlin](https://img.shields.io/badge/Kotlin-111111?style=for-the-badge&logo=kotlin&logoColor=7F52FF)](#)
-[![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB)](#)
+[![QBLOCK](https://img.shields.io/badge/QBLOCK-FA4616?style=for-the-badge)](#)
+[![Android](https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=3DDC84)](https://developer.android.com/)
+[![iOS](https://img.shields.io/badge/iOS-111111?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://developer.apple.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6)](https://www.typescriptlang.org/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-111111?style=for-the-badge&logo=kotlin&logoColor=7F52FF)](https://kotlinlang.org/)
+[![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB)](https://www.python.org/)
 
 </div>
 
 ---
 
-# About
+# hey, i'm h3
 
-I'm **h3**, a software engineer at **QBLOCK**.
+I'm a software engineer at **QBLOCK**.
 
-I build software across **mobile, web, backend systems, LLMs, AI applications, and APIs**.
+I build things across **Android, iOS, web, backend systems, LLMs, AI applications, APIs, and reverse engineering**.
 
-My work ranges from native Android engineering and modern web applications to building AI-powered systems, APIs, developer tools, and experimental software.
+I like making products from the ground up — figuring out how something should work, building the actual software, connecting the systems together, and making the final thing feel good to use.
 
-I care about understanding the systems underneath what I build — from architecture and APIs to models, infrastructure, and user experience.
+A lot of my work is experimental too.
 
-**No vibe coding.**
-
-AI can be an extremely useful engineering tool, but it doesn't replace understanding the code, architecture, or system.
+Sometimes I have an idea and just want to see if I can actually build it.
 
 ---
 
-# What I Build
+# what i do
 
-## Mobile
+### 📱 Mobile
 
-I build native and modern mobile applications with a focus on performance, architecture, usability, and polished interfaces.
+I build mobile applications for both **Android and iOS**.
 
-**Technologies**
+**Android**
 
-`Android` · `Kotlin` · `Jetpack Compose` · `Native APIs` · `Mobile Architecture`
+- Kotlin
+- Jetpack Compose
+- Android architecture
+- Native APIs
+- Mobile UI
+- Performance
+- Application systems
 
----
+**iOS**
 
-## Web
+- Swift
+- SwiftUI
+- iOS architecture
+- Native APIs
+- Mobile UI
+- Apple platforms
+- Application systems
 
-I build modern web applications and platforms with a focus on maintainable code, responsive interfaces, reliable data flows, and good product design.
-
-**Technologies**
-
-`TypeScript` · `JavaScript` · `React` · `Next.js` · `APIs` · `Web Architecture`
-
----
-
-## LLM & AI Engineering
-
-I create **LLMs, AI applications, and AI APIs** from an engineering perspective.
-
-This includes:
-
-- LLM development and experimentation
-- AI application architecture
-- AI-powered products
-- AI APIs
-- Model inference
-- AI agents and system workflows
-- API integrations
-- Evaluation and experimentation
-- Backend infrastructure for AI applications
-- Developer tooling
-
-I’m interested in what happens **under the hood**, not just the interface around a model.
+I like working close to the platform and understanding how the application actually works underneath the UI.
 
 ---
 
-## Systems Engineering
+### 🌐 Web
 
-I enjoy building software where multiple components have to work together as one system.
+I build modern web applications and platforms.
 
-Areas I work with include:
-
-- API architecture
+- TypeScript
+- JavaScript
+- React
+- Next.js
+- APIs
 - Backend systems
-- automation
-- application architecture
-- system orchestration
-- data flows
-- developer tooling
-- integrations
-- experimental systems
+- Interactive interfaces
+- Web architecture
 
 ---
 
-# Selected Work
+### 🧠 LLMs & AI
+
+I build **LLMs, AI applications, and AI APIs**.
+
+I'm interested in the engineering behind AI products — models, inference, APIs, tools, workflows, and the systems connecting everything together.
+
+Things I work on include:
+
+- LLM applications
+- AI APIs
+- AI-powered products
+- model experiments
+- inference systems
+- AI tools
+- automated workflows
+- API integrations
+- intelligent software
+
+---
+
+### 🔬 Reverse Engineering
+
+I also work with **reverse engineering and software analysis**.
+
+I'm interested in understanding how software works when you don't have the original implementation in front of you.
+
+That can include:
+
+- application analysis
+- binary analysis
+- protocol analysis
+- debugging
+- runtime behavior
+- software internals
+- API behavior
+- understanding compiled applications
+- security research
+
+The interesting part for me is taking something that looks like a black box and figuring out what is actually happening inside it.
+
+---
+
+### ⚙️ Systems
+
+I like building software where multiple parts have to work together.
+
+That can mean:
+
+- APIs
+- backend systems
+- automation
+- data flows
+- application architecture
+- developer tools
+- system workflows
+- integrations
+- infrastructure
+
+---
+
+# projects
 
 ## QBLOCK
 
 **Gaming · Social · Interactive Systems**
 
-QBLOCK is a gaming and social platform built around interactive experiences, discovery, identity, communities, and game systems.
+QBLOCK is the main thing I work on.
 
-My work focuses on building the product as a connected software system — from mobile interfaces and game discovery to profiles, social features, APIs, and underlying data models.
+It's a gaming/social platform built around games, experiences, discovery, identity, communities, and interactive systems.
 
-**Focus**
+I've worked across different parts of the product, from the actual application experience to the systems behind it.
 
-`Mobile` · `Web` · `Game Systems` · `Social` · `UI Systems` · `Architecture`
+**Built around:**
+
+`Gaming` · `Social` · `Mobile` · `Web` · `Game Systems` · `APIs`
 
 ---
 
 ## Sora
 
-**Systemic Intelligence · LLMs · AI Applications**
+**LLM · AI Application · System Builder**
 
-Sora is an experimental platform exploring how LLMs and AI systems can operate across interconnected workflows, tools, APIs, data, and software.
+Sora is an **LLM/application that lets users create systems**.
 
-The goal is to move beyond a simple chat interface and explore systems where AI can reason about tasks, coordinate workflows, interact with tools, and create useful software.
+Instead of only asking an AI a question and getting an answer, the user can describe what they want a system to do.
 
-**Focus**
+Sora helps turn that idea into a connected system of actions, logic, tools, APIs, and workflows.
 
-`LLMs` · `AI APIs` · `Systems` · `Automation` · `Web` · `Research`
-
----
-
-# Engineering Stack
-
-<div align="center">
-
-### Languages
-
-![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6)
-![Kotlin](https://img.shields.io/badge/Kotlin-111111?style=flat-square&logo=kotlin&logoColor=7F52FF)
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E)
-
-### Mobile & Web
-
-![Android](https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=3DDC84)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-111111?style=flat-square&logo=jetpackcompose&logoColor=4285F4)
-![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
-
-### Engineering
-
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=FFFFFF)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111111?style=flat-square&logo=githubactions&logoColor=2088FF)
-![REST APIs](https://img.shields.io/badge/REST_APIs-111111?style=flat-square&logoColor=FFFFFF)
-
-</div>
-
----
-
-# Current Focus
-
-I'm currently exploring the intersection of:
+For example:
 
 ```text
-Software
-   ×
-Mobile
-   ×
-Web
-   ×
-LLMs
-   ×
-AI APIs
-   ×
-Systems
+User
+
+"I want something that checks the weather
+ every morning and tells me if I need an
+ umbrella."
+
+        ↓
+
+      Sora
+
+        ↓
+
+     Trigger
+        ↓
+   Get Weather
+        ↓
+ Check Condition
+        ↓
+Send Notification
